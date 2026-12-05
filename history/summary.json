@@ -5,14 +5,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/nexirift.com.ico",
     "slug": "nexirift-primary",
     "status": "down",
-    "uptime": "96.55%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.65%",
+    "uptime": "96.53%",
+    "uptimeDay": "92.11%",
+    "uptimeWeek": "98.87%",
+    "uptimeMonth": "99.74%",
+    "uptimeYear": "99.63%",
     "time": 1307,
     "timeDay": 10375,
-    "timeWeek": 3693,
+    "timeWeek": 4161,
     "timeMonth": 1699,
     "timeYear": 1439,
     "dailyMinutesDown": {
@@ -34,7 +34,8 @@
       "2026-09-22": 282,
       "2026-10-05": 499,
       "2026-10-18": 5,
-      "2026-10-17": 105
+      "2026-10-17": 105,
+      "2026-12-05": 114
     }
   }
 ]
